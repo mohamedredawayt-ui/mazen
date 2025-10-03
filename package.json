@@ -1,0 +1,26 @@
+{
+  "name": "live-dashboard",
+  "version": "1.0.0",
+  "description": "لوحة تحكم حية - Live Dashboard with React & Node.js",
+  "scripts": {
+    "install-all": "cd dashboard-client && npm install && cd ../dashboard-server && npm install",
+    "dev": "concurrently \"cd dashboard-server && npm start\" \"cd dashboard-client && npm start\"",
+    "server": "cd dashboard-server && npm start",
+    "client": "cd dashboard-client && npm start",
+    "build": "cd dashboard-client && npm run build"
+  },
+  "keywords": [
+    "dashboard",
+    "react",
+    "nodejs",
+    "express",
+    "mongodb",
+    "live-dashboard"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
